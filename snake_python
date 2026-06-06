@@ -26,7 +26,7 @@ food.goto(0,100)
 
 # --- Score & vitesse ---
 score = 0
-speed = 300   # délai en ms (plus petit = plus rapide)
+speed = 200   # délai en ms (plus petit = plus rapide)
 
 pen = turtle.Turtle()
 pen.hideturtle()
@@ -36,7 +36,7 @@ pen.penup()
 def update_score():
     pen.clear()
     pen.goto(0,260)
-    pen.write(f"Score : {score}   Délai : {speed} ms", align="center", font=("Arial", 20, "bold"))
+    pen.write(f"| Score : {score} | Délai : {speed} ms |", align="center", font=("Arial", 20, "bold"))
 
 update_score()
 
